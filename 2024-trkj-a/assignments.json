@@ -247,6 +247,25 @@
         "mode": "manual",
         "max_points": 100
       }
+    },
+    {
+      "slug": "tugas-crud-di-flutter",
+      "name": "Tugas CRUD di Flutter",
+      "mode": "individual",
+      "autograder": "default",
+      "feedback_pr": false,
+      "empty_repo": true,
+      "due": "2026-12-10T03:10:00Z",
+      "due_meta": {
+        "input": "2026-12-10T10:10:00",
+        "zone": "Asia/Jakarta",
+        "offset": "+07:00",
+        "source": "auto-detected"
+      },
+      "grading": {
+        "mode": "manual",
+        "max_points": 100
+      }
     }
   ]
 }
